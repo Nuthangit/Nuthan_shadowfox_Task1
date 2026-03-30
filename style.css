@@ -1,0 +1,143 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial;
+}
+
+body{
+background:#0a0f1f;
+color:white;
+}
+
+/* Navbar */
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 80px;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+}
+
+nav ul li{
+margin:0 15px;
+}
+
+nav ul li a{
+text-decoration:none;
+color:white;
+}
+
+.logo{
+color:#00e5ff;
+}
+
+.btn{
+background:#ff2a6d;
+border:none;
+padding:10px 20px;
+color:white;
+border-radius:5px;
+cursor:pointer;
+}
+
+.btn-outline{
+border:2px solid #00e5ff;
+background:none;
+color:#00e5ff;
+padding:10px 20px;
+margin-left:10px;
+border-radius:5px;
+cursor:pointer;
+}
+
+
+/* Hero Section */
+
+.hero{
+padding:80px;
+}
+
+.hero-container{
+display:flex;
+align-items:center;
+justify-content:space-between;
+}
+
+.hero-img img{
+width:250px;
+border-radius:50%;
+border:5px solid #00e5ff;
+}
+
+.hero-text h1{
+font-size:40px;
+margin:10px 0;
+}
+
+.hero-text p{
+margin:20px 0;
+max-width:500px;
+}
+
+/* Cards */
+
+.card{
+background:#111933;
+padding:20px;
+margin:20px 80px;
+border-radius:10px;
+}
+
+/* Skills */
+
+.skills{
+display:flex;
+flex-wrap:wrap;
+padding:20px 80px;
+}
+
+.skills div{
+background:#111933;
+margin:10px;
+padding:15px 20px;
+border-radius:6px;
+}
+
+/* Projects */
+
+.project-card{
+background:#111933;
+margin:20px 80px;
+padding:25px;
+border-radius:10px;
+transition:0.3s;
+}
+
+.project-card:hover{
+transform:translateY(-5px);
+box-shadow:0 0 15px #00e5ff;
+}
+
+.project-card ul{
+margin-top:10px;
+padding-left:20px;
+}
+
+.project-card li{
+margin:6px 0;
+}
+
+/* Footer */
+
+footer{
+text-align:center;
+padding:20px;
+margin-top:40px;
+background:#111933;
+}
